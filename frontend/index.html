@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insurance Cost Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>Medical Insurance Cost Predictor</h1>
+    <p class="subtitle">Enter your details to get an estimated yearly insurance cost.</p>
+
+    <form id="predict-form">
+
+      <label for="age">Age</label>
+      <input type="number" id="age" min="18" max="100" placeholder="e.g. 30" required>
+
+      <label for="sex">Sex</label>
+      <select id="sex">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <label for="bmi">BMI</label>
+      <input type="number" id="bmi" step="0.1" min="10" max="60" placeholder="e.g. 24.5" required>
+
+      <label for="children">Number of children</label>
+      <input type="number" id="children" min="0" max="10" placeholder="e.g. 2" required>
+
+      <label for="smoker">Do you smoke?</label>
+      <select id="smoker">
+        <option value="no">No</option>
+        <option value="yes">Yes</option>
+      </select>
+
+      <label for="region">Region</label>
+      <select id="region">
+        <option value="southeast">Southeast</option>
+        <option value="southwest">Southwest</option>
+        <option value="northeast">Northeast</option>
+        <option value="northwest">Northwest</option>
+      </select>
+
+      <button type="submit">Predict cost</button>
+    </form>
+
+    <div id="result" class="result hidden"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

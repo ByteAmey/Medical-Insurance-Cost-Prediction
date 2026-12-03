@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef3f7;
+  margin: 0;
+  padding: 20px;
+}
+
+.card {
+  max-width: 420px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 24px;
+  margin: 0 0 8px;
+  color: #12344d;
+}
+
+.subtitle {
+  color: #5b6b78;
+  margin: 0 0 20px;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+  color: #12344d;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #c3ccd4;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px;
+  font-size: 16px;
+  color: white;
+  background-color: #0f6e8c;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b566e;
+}
+
+.result {
+  margin-top: 22px;
+  padding: 16px;
+  text-align: center;
+  font-size: 18px;
+  background-color: #e3f4ea;
+  border-radius: 6px;
+  color: #12344d;
+}
+
+.result strong {
+  display: block;
+  font-size: 30px;
+  margin-top: 4px;
+}
+
+.result.error {
+  background-color: #fbe3e3;
+}
+
+.hidden {
+  display: none;
+}
